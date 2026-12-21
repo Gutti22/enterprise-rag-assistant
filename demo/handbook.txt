@@ -1,0 +1,19 @@
+Vacation policy / Política de vacaciones: Employees accrue 15 paid vacation days per year. Employees must submit a vacation request through the HR portal at least 10 business days in advance. Los empleados tienen 15 días de vacaciones pagadas al año y solicitan vacaciones mediante el portal de RR. HH. con 10 días hábiles de anticipación.
+
+Remote work / Trabajo remoto: Employees may work remotely up to 3 days per week with manager approval. El personal puede trabajar de forma remota hasta 3 días por semana con aprobación del supervisor.
+
+Expense reimbursement / Reembolso de gastos: Expense reimbursement claims must be submitted within 30 calendar days with original receipts. Los reembolsos deben solicitarse dentro de 30 días calendario con recibos originales.
+
+Password policy / Política de contraseñas: Passwords must contain at least 12 characters and multifactor authentication is mandatory. Las contraseñas deben tener al menos 12 caracteres y la autenticación multifactor es obligatoria.
+
+Incident reporting / Reporte de incidentes: Security incidents must be reported to the IT security team within 1 hour of discovery. Los incidentes de seguridad deben reportarse al equipo de seguridad informática en 1 hora.
+
+Training allowance / Presupuesto de capacitación: Each employee receives a yearly training allowance of USD 500. Cada empleado recibe un presupuesto anual de capacitación de USD 500.
+
+Equipment return / Devolución de equipo: Company laptops and accessories must be returned within 5 business days after employment ends. Las laptops y accesorios deben devolverse en 5 días hábiles tras finalizar el empleo.
+
+Travel approval / Aprobación de viajes: Business travel requires written approval from the department head before booking. Los viajes de negocios requieren aprobación escrita del jefe de departamento antes de reservar.
+
+Performance review / Evaluación de desempeño: Performance reviews occur twice per year, in June and December. Las evaluaciones de desempeño se realizan dos veces al año, en junio y diciembre.
+
+Support desk / Mesa de ayuda: The IT support desk operates Monday through Friday from 8 AM to 5 PM. La mesa de ayuda informática opera de lunes a viernes de 8 AM a 5 PM.

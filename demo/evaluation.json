@@ -1,0 +1,222 @@
+[
+  {
+    "question": "How many vacation days?",
+    "expected": "15 paid vacation days"
+  },
+  {
+    "question": "What is the paid vacation policy?",
+    "expected": "15 paid vacation days"
+  },
+  {
+    "question": "Cuantos días de vacaciones pagadas?",
+    "expected": "15 paid vacation days"
+  },
+  {
+    "question": "Cuál es la política de vacaciones?",
+    "expected": "15 paid vacation days"
+  },
+  {
+    "question": "Employees accrue how many vacation days?",
+    "expected": "15 paid vacation days"
+  },
+  {
+    "question": "How many remote work days?",
+    "expected": "3 days per week"
+  },
+  {
+    "question": "What is remote work policy?",
+    "expected": "3 days per week"
+  },
+  {
+    "question": "Cuantos días de trabajo remoto?",
+    "expected": "3 days per week"
+  },
+  {
+    "question": "Remote work manager approval?",
+    "expected": "3 days per week"
+  },
+  {
+    "question": "Cuál es la regla de trabajo remoto?",
+    "expected": "3 days per week"
+  },
+  {
+    "question": "How long for expense reimbursement?",
+    "expected": "30 calendar days"
+  },
+  {
+    "question": "Expense reimbursement claims deadline?",
+    "expected": "30 calendar days"
+  },
+  {
+    "question": "Plazo de reembolso de gastos?",
+    "expected": "30 calendar days"
+  },
+  {
+    "question": "Recibos originales para reembolso de gastos?",
+    "expected": "30 calendar days"
+  },
+  {
+    "question": "What are expense reimbursement requirements?",
+    "expected": "30 calendar days"
+  },
+  {
+    "question": "Password policy minimum characters?",
+    "expected": "12 characters"
+  },
+  {
+    "question": "How many characters for passwords?",
+    "expected": "12 characters"
+  },
+  {
+    "question": "Cuantos caracteres de contraseñas?",
+    "expected": "12 characters"
+  },
+  {
+    "question": "Política de contraseñas?",
+    "expected": "12 characters"
+  },
+  {
+    "question": "Passwords and multifactor authentication?",
+    "expected": "12 characters"
+  },
+  {
+    "question": "Security incident reporting deadline?",
+    "expected": "1 hour"
+  },
+  {
+    "question": "How long to report security incidents?",
+    "expected": "1 hour"
+  },
+  {
+    "question": "Reporte de incidentes de seguridad?",
+    "expected": "1 hour"
+  },
+  {
+    "question": "A quién reportar incidentes de seguridad?",
+    "expected": "1 hour"
+  },
+  {
+    "question": "Incident reporting security team?",
+    "expected": "1 hour"
+  },
+  {
+    "question": "Training allowance amount?",
+    "expected": "USD 500"
+  },
+  {
+    "question": "What is yearly training allowance?",
+    "expected": "USD 500"
+  },
+  {
+    "question": "Presupuesto de capacitación anual?",
+    "expected": "USD 500"
+  },
+  {
+    "question": "Cuánto es el presupuesto de capacitación?",
+    "expected": "USD 500"
+  },
+  {
+    "question": "Employee training allowance USD?",
+    "expected": "USD 500"
+  },
+  {
+    "question": "Equipment return deadline?",
+    "expected": "5 business days"
+  },
+  {
+    "question": "How long to return company laptops?",
+    "expected": "5 business days"
+  },
+  {
+    "question": "Devolución de equipo plazo?",
+    "expected": "5 business days"
+  },
+  {
+    "question": "Cuándo devolver laptops y accesorios?",
+    "expected": "5 business days"
+  },
+  {
+    "question": "Company equipment return after employment?",
+    "expected": "5 business days"
+  },
+  {
+    "question": "Business travel approval requirements?",
+    "expected": "written approval"
+  },
+  {
+    "question": "What approval before booking business travel?",
+    "expected": "written approval"
+  },
+  {
+    "question": "Aprobación de viajes de negocios?",
+    "expected": "written approval"
+  },
+  {
+    "question": "Quién da aprobación de viajes?",
+    "expected": "written approval"
+  },
+  {
+    "question": "Business travel department head?",
+    "expected": "written approval"
+  },
+  {
+    "question": "Performance review months?",
+    "expected": "June and December"
+  },
+  {
+    "question": "When are performance reviews?",
+    "expected": "June and December"
+  },
+  {
+    "question": "Evaluación de desempeño cada año?",
+    "expected": "June and December"
+  },
+  {
+    "question": "Cuándo se realizan evaluaciones de desempeño?",
+    "expected": "June and December"
+  },
+  {
+    "question": "Performance review schedule?",
+    "expected": "June and December"
+  },
+  {
+    "question": "What hours IT support desk?",
+    "expected": "8 AM to 5 PM"
+  },
+  {
+    "question": "When does support desk operate?",
+    "expected": "8 AM to 5 PM"
+  },
+  {
+    "question": "Horario mesa de ayuda informática?",
+    "expected": "8 AM to 5 PM"
+  },
+  {
+    "question": "Qué horario mesa de ayuda?",
+    "expected": "8 AM to 5 PM"
+  },
+  {
+    "question": "Support desk Monday through Friday?",
+    "expected": "8 AM to 5 PM"
+  },
+  {
+    "question": "What is the recipe for chocolate cake?",
+    "expected": null
+  },
+  {
+    "question": "Who won the World Cup?",
+    "expected": null
+  },
+  {
+    "question": "Cuánto cuesta una bicicleta?",
+    "expected": null
+  },
+  {
+    "question": "How tall is Mount Everest?",
+    "expected": null
+  },
+  {
+    "question": "What are the rules of chess?",
+    "expected": null
+  }
+]

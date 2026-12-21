@@ -1,0 +1,337 @@
+{
+  "passed": 55,
+  "total": 55,
+  "accuracy": 1.0,
+  "results": [
+    {
+      "question": "How many vacation days?",
+      "expected": "15 paid vacation days",
+      "pass": true,
+      "answer": "Vacation policy / Política de vacaciones: Employees accrue 15 paid vacation days per year. Employees must submit a vacation request through the HR portal at least 10 business days in advance. Los empleados tienen 15 días de vacaciones pagadas al año y solicitan vacaciones mediante el portal de RR. HH. con 10 días hábiles de anticipación."
+    },
+    {
+      "question": "What is the paid vacation policy?",
+      "expected": "15 paid vacation days",
+      "pass": true,
+      "answer": "Vacation policy / Política de vacaciones: Employees accrue 15 paid vacation days per year. Employees must submit a vacation request through the HR portal at least 10 business days in advance. Los empleados tienen 15 días de vacaciones pagadas al año y solicitan vacaciones mediante el portal de RR. HH. con 10 días hábiles de anticipación."
+    },
+    {
+      "question": "Cuantos días de vacaciones pagadas?",
+      "expected": "15 paid vacation days",
+      "pass": true,
+      "answer": "Vacation policy / Política de vacaciones: Employees accrue 15 paid vacation days per year. Employees must submit a vacation request through the HR portal at least 10 business days in advance. Los empleados tienen 15 días de vacaciones pagadas al año y solicitan vacaciones mediante el portal de RR. HH. con 10 días hábiles de anticipación."
+    },
+    {
+      "question": "Cuál es la política de vacaciones?",
+      "expected": "15 paid vacation days",
+      "pass": true,
+      "answer": "Vacation policy / Política de vacaciones: Employees accrue 15 paid vacation days per year. Employees must submit a vacation request through the HR portal at least 10 business days in advance. Los empleados tienen 15 días de vacaciones pagadas al año y solicitan vacaciones mediante el portal de RR. HH. con 10 días hábiles de anticipación."
+    },
+    {
+      "question": "Employees accrue how many vacation days?",
+      "expected": "15 paid vacation days",
+      "pass": true,
+      "answer": "Vacation policy / Política de vacaciones: Employees accrue 15 paid vacation days per year. Employees must submit a vacation request through the HR portal at least 10 business days in advance. Los empleados tienen 15 días de vacaciones pagadas al año y solicitan vacaciones mediante el portal de RR. HH. con 10 días hábiles de anticipación."
+    },
+    {
+      "question": "How many remote work days?",
+      "expected": "3 days per week",
+      "pass": true,
+      "answer": "Remote work / Trabajo remoto: Employees may work remotely up to 3 days per week with manager approval. El personal puede trabajar de forma remota hasta 3 días por semana con aprobación del supervisor."
+    },
+    {
+      "question": "What is remote work policy?",
+      "expected": "3 days per week",
+      "pass": true,
+      "answer": "Remote work / Trabajo remoto: Employees may work remotely up to 3 days per week with manager approval. El personal puede trabajar de forma remota hasta 3 días por semana con aprobación del supervisor."
+    },
+    {
+      "question": "Cuantos días de trabajo remoto?",
+      "expected": "3 days per week",
+      "pass": true,
+      "answer": "Remote work / Trabajo remoto: Employees may work remotely up to 3 days per week with manager approval. El personal puede trabajar de forma remota hasta 3 días por semana con aprobación del supervisor."
+    },
+    {
+      "question": "Remote work manager approval?",
+      "expected": "3 days per week",
+      "pass": true,
+      "answer": "Remote work / Trabajo remoto: Employees may work remotely up to 3 days per week with manager approval. El personal puede trabajar de forma remota hasta 3 días por semana con aprobación del supervisor."
+    },
+    {
+      "question": "Cuál es la regla de trabajo remoto?",
+      "expected": "3 days per week",
+      "pass": true,
+      "answer": "Remote work / Trabajo remoto: Employees may work remotely up to 3 days per week with manager approval. El personal puede trabajar de forma remota hasta 3 días por semana con aprobación del supervisor."
+    },
+    {
+      "question": "How long for expense reimbursement?",
+      "expected": "30 calendar days",
+      "pass": true,
+      "answer": "Expense reimbursement / Reembolso de gastos: Expense reimbursement claims must be submitted within 30 calendar days with original receipts. Los reembolsos deben solicitarse dentro de 30 días calendario con recibos originales."
+    },
+    {
+      "question": "Expense reimbursement claims deadline?",
+      "expected": "30 calendar days",
+      "pass": true,
+      "answer": "Expense reimbursement / Reembolso de gastos: Expense reimbursement claims must be submitted within 30 calendar days with original receipts. Los reembolsos deben solicitarse dentro de 30 días calendario con recibos originales."
+    },
+    {
+      "question": "Plazo de reembolso de gastos?",
+      "expected": "30 calendar days",
+      "pass": true,
+      "answer": "Expense reimbursement / Reembolso de gastos: Expense reimbursement claims must be submitted within 30 calendar days with original receipts. Los reembolsos deben solicitarse dentro de 30 días calendario con recibos originales."
+    },
+    {
+      "question": "Recibos originales para reembolso de gastos?",
+      "expected": "30 calendar days",
+      "pass": true,
+      "answer": "Expense reimbursement / Reembolso de gastos: Expense reimbursement claims must be submitted within 30 calendar days with original receipts. Los reembolsos deben solicitarse dentro de 30 días calendario con recibos originales."
+    },
+    {
+      "question": "What are expense reimbursement requirements?",
+      "expected": "30 calendar days",
+      "pass": true,
+      "answer": "Expense reimbursement / Reembolso de gastos: Expense reimbursement claims must be submitted within 30 calendar days with original receipts. Los reembolsos deben solicitarse dentro de 30 días calendario con recibos originales."
+    },
+    {
+      "question": "Password policy minimum characters?",
+      "expected": "12 characters",
+      "pass": true,
+      "answer": "Password policy / Política de contraseñas: Passwords must contain at least 12 characters and multifactor authentication is mandatory. Las contraseñas deben tener al menos 12 caracteres y la autenticación multifactor es obligatoria."
+    },
+    {
+      "question": "How many characters for passwords?",
+      "expected": "12 characters",
+      "pass": true,
+      "answer": "Password policy / Política de contraseñas: Passwords must contain at least 12 characters and multifactor authentication is mandatory. Las contraseñas deben tener al menos 12 caracteres y la autenticación multifactor es obligatoria."
+    },
+    {
+      "question": "Cuantos caracteres de contraseñas?",
+      "expected": "12 characters",
+      "pass": true,
+      "answer": "Password policy / Política de contraseñas: Passwords must contain at least 12 characters and multifactor authentication is mandatory. Las contraseñas deben tener al menos 12 caracteres y la autenticación multifactor es obligatoria."
+    },
+    {
+      "question": "Política de contraseñas?",
+      "expected": "12 characters",
+      "pass": true,
+      "answer": "Password policy / Política de contraseñas: Passwords must contain at least 12 characters and multifactor authentication is mandatory. Las contraseñas deben tener al menos 12 caracteres y la autenticación multifactor es obligatoria."
+    },
+    {
+      "question": "Passwords and multifactor authentication?",
+      "expected": "12 characters",
+      "pass": true,
+      "answer": "Password policy / Política de contraseñas: Passwords must contain at least 12 characters and multifactor authentication is mandatory. Las contraseñas deben tener al menos 12 caracteres y la autenticación multifactor es obligatoria."
+    },
+    {
+      "question": "Security incident reporting deadline?",
+      "expected": "1 hour",
+      "pass": true,
+      "answer": "Incident reporting / Reporte de incidentes: Security incidents must be reported to the IT security team within 1 hour of discovery. Los incidentes de seguridad deben reportarse al equipo de seguridad informática en 1 hora."
+    },
+    {
+      "question": "How long to report security incidents?",
+      "expected": "1 hour",
+      "pass": true,
+      "answer": "Incident reporting / Reporte de incidentes: Security incidents must be reported to the IT security team within 1 hour of discovery. Los incidentes de seguridad deben reportarse al equipo de seguridad informática en 1 hora."
+    },
+    {
+      "question": "Reporte de incidentes de seguridad?",
+      "expected": "1 hour",
+      "pass": true,
+      "answer": "Incident reporting / Reporte de incidentes: Security incidents must be reported to the IT security team within 1 hour of discovery. Los incidentes de seguridad deben reportarse al equipo de seguridad informática en 1 hora."
+    },
+    {
+      "question": "A quién reportar incidentes de seguridad?",
+      "expected": "1 hour",
+      "pass": true,
+      "answer": "Incident reporting / Reporte de incidentes: Security incidents must be reported to the IT security team within 1 hour of discovery. Los incidentes de seguridad deben reportarse al equipo de seguridad informática en 1 hora."
+    },
+    {
+      "question": "Incident reporting security team?",
+      "expected": "1 hour",
+      "pass": true,
+      "answer": "Incident reporting / Reporte de incidentes: Security incidents must be reported to the IT security team within 1 hour of discovery. Los incidentes de seguridad deben reportarse al equipo de seguridad informática en 1 hora."
+    },
+    {
+      "question": "Training allowance amount?",
+      "expected": "USD 500",
+      "pass": true,
+      "answer": "Training allowance / Presupuesto de capacitación: Each employee receives a yearly training allowance of USD 500. Cada empleado recibe un presupuesto anual de capacitación de USD 500."
+    },
+    {
+      "question": "What is yearly training allowance?",
+      "expected": "USD 500",
+      "pass": true,
+      "answer": "Training allowance / Presupuesto de capacitación: Each employee receives a yearly training allowance of USD 500. Cada empleado recibe un presupuesto anual de capacitación de USD 500."
+    },
+    {
+      "question": "Presupuesto de capacitación anual?",
+      "expected": "USD 500",
+      "pass": true,
+      "answer": "Training allowance / Presupuesto de capacitación: Each employee receives a yearly training allowance of USD 500. Cada empleado recibe un presupuesto anual de capacitación de USD 500."
+    },
+    {
+      "question": "Cuánto es el presupuesto de capacitación?",
+      "expected": "USD 500",
+      "pass": true,
+      "answer": "Training allowance / Presupuesto de capacitación: Each employee receives a yearly training allowance of USD 500. Cada empleado recibe un presupuesto anual de capacitación de USD 500."
+    },
+    {
+      "question": "Employee training allowance USD?",
+      "expected": "USD 500",
+      "pass": true,
+      "answer": "Training allowance / Presupuesto de capacitación: Each employee receives a yearly training allowance of USD 500. Cada empleado recibe un presupuesto anual de capacitación de USD 500."
+    },
+    {
+      "question": "Equipment return deadline?",
+      "expected": "5 business days",
+      "pass": true,
+      "answer": "Equipment return / Devolución de equipo: Company laptops and accessories must be returned within 5 business days after employment ends. Las laptops y accesorios deben devolverse en 5 días hábiles tras finalizar el empleo."
+    },
+    {
+      "question": "How long to return company laptops?",
+      "expected": "5 business days",
+      "pass": true,
+      "answer": "Equipment return / Devolución de equipo: Company laptops and accessories must be returned within 5 business days after employment ends. Las laptops y accesorios deben devolverse en 5 días hábiles tras finalizar el empleo."
+    },
+    {
+      "question": "Devolución de equipo plazo?",
+      "expected": "5 business days",
+      "pass": true,
+      "answer": "Equipment return / Devolución de equipo: Company laptops and accessories must be returned within 5 business days after employment ends. Las laptops y accesorios deben devolverse en 5 días hábiles tras finalizar el empleo."
+    },
+    {
+      "question": "Cuándo devolver laptops y accesorios?",
+      "expected": "5 business days",
+      "pass": true,
+      "answer": "Equipment return / Devolución de equipo: Company laptops and accessories must be returned within 5 business days after employment ends. Las laptops y accesorios deben devolverse en 5 días hábiles tras finalizar el empleo."
+    },
+    {
+      "question": "Company equipment return after employment?",
+      "expected": "5 business days",
+      "pass": true,
+      "answer": "Equipment return / Devolución de equipo: Company laptops and accessories must be returned within 5 business days after employment ends. Las laptops y accesorios deben devolverse en 5 días hábiles tras finalizar el empleo."
+    },
+    {
+      "question": "Business travel approval requirements?",
+      "expected": "written approval",
+      "pass": true,
+      "answer": "Travel approval / Aprobación de viajes: Business travel requires written approval from the department head before booking. Los viajes de negocios requieren aprobación escrita del jefe de departamento antes de reservar."
+    },
+    {
+      "question": "What approval before booking business travel?",
+      "expected": "written approval",
+      "pass": true,
+      "answer": "Travel approval / Aprobación de viajes: Business travel requires written approval from the department head before booking. Los viajes de negocios requieren aprobación escrita del jefe de departamento antes de reservar."
+    },
+    {
+      "question": "Aprobación de viajes de negocios?",
+      "expected": "written approval",
+      "pass": true,
+      "answer": "Travel approval / Aprobación de viajes: Business travel requires written approval from the department head before booking. Los viajes de negocios requieren aprobación escrita del jefe de departamento antes de reservar."
+    },
+    {
+      "question": "Quién da aprobación de viajes?",
+      "expected": "written approval",
+      "pass": true,
+      "answer": "Travel approval / Aprobación de viajes: Business travel requires written approval from the department head before booking. Los viajes de negocios requieren aprobación escrita del jefe de departamento antes de reservar."
+    },
+    {
+      "question": "Business travel department head?",
+      "expected": "written approval",
+      "pass": true,
+      "answer": "Travel approval / Aprobación de viajes: Business travel requires written approval from the department head before booking. Los viajes de negocios requieren aprobación escrita del jefe de departamento antes de reservar."
+    },
+    {
+      "question": "Performance review months?",
+      "expected": "June and December",
+      "pass": true,
+      "answer": "Performance review / Evaluación de desempeño: Performance reviews occur twice per year, in June and December. Las evaluaciones de desempeño se realizan dos veces al año, en junio y diciembre."
+    },
+    {
+      "question": "When are performance reviews?",
+      "expected": "June and December",
+      "pass": true,
+      "answer": "Performance review / Evaluación de desempeño: Performance reviews occur twice per year, in June and December. Las evaluaciones de desempeño se realizan dos veces al año, en junio y diciembre."
+    },
+    {
+      "question": "Evaluación de desempeño cada año?",
+      "expected": "June and December",
+      "pass": true,
+      "answer": "Performance review / Evaluación de desempeño: Performance reviews occur twice per year, in June and December. Las evaluaciones de desempeño se realizan dos veces al año, en junio y diciembre."
+    },
+    {
+      "question": "Cuándo se realizan evaluaciones de desempeño?",
+      "expected": "June and December",
+      "pass": true,
+      "answer": "Performance review / Evaluación de desempeño: Performance reviews occur twice per year, in June and December. Las evaluaciones de desempeño se realizan dos veces al año, en junio y diciembre."
+    },
+    {
+      "question": "Performance review schedule?",
+      "expected": "June and December",
+      "pass": true,
+      "answer": "Performance review / Evaluación de desempeño: Performance reviews occur twice per year, in June and December. Las evaluaciones de desempeño se realizan dos veces al año, en junio y diciembre."
+    },
+    {
+      "question": "What hours IT support desk?",
+      "expected": "8 AM to 5 PM",
+      "pass": true,
+      "answer": "Support desk / Mesa de ayuda: The IT support desk operates Monday through Friday from 8 AM to 5 PM. La mesa de ayuda informática opera de lunes a viernes de 8 AM a 5 PM."
+    },
+    {
+      "question": "When does support desk operate?",
+      "expected": "8 AM to 5 PM",
+      "pass": true,
+      "answer": "Support desk / Mesa de ayuda: The IT support desk operates Monday through Friday from 8 AM to 5 PM. La mesa de ayuda informática opera de lunes a viernes de 8 AM a 5 PM."
+    },
+    {
+      "question": "Horario mesa de ayuda informática?",
+      "expected": "8 AM to 5 PM",
+      "pass": true,
+      "answer": "Support desk / Mesa de ayuda: The IT support desk operates Monday through Friday from 8 AM to 5 PM. La mesa de ayuda informática opera de lunes a viernes de 8 AM a 5 PM."
+    },
+    {
+      "question": "Qué horario mesa de ayuda?",
+      "expected": "8 AM to 5 PM",
+      "pass": true,
+      "answer": "Support desk / Mesa de ayuda: The IT support desk operates Monday through Friday from 8 AM to 5 PM. La mesa de ayuda informática opera de lunes a viernes de 8 AM a 5 PM."
+    },
+    {
+      "question": "Support desk Monday through Friday?",
+      "expected": "8 AM to 5 PM",
+      "pass": true,
+      "answer": "Support desk / Mesa de ayuda: The IT support desk operates Monday through Friday from 8 AM to 5 PM. La mesa de ayuda informática opera de lunes a viernes de 8 AM a 5 PM."
+    },
+    {
+      "question": "What is the recipe for chocolate cake?",
+      "expected": null,
+      "pass": true,
+      "answer": "I could not find enough information in the available documents."
+    },
+    {
+      "question": "Who won the World Cup?",
+      "expected": null,
+      "pass": true,
+      "answer": "I could not find enough information in the available documents."
+    },
+    {
+      "question": "Cuánto cuesta una bicicleta?",
+      "expected": null,
+      "pass": true,
+      "answer": "I could not find enough information in the available documents."
+    },
+    {
+      "question": "How tall is Mount Everest?",
+      "expected": null,
+      "pass": true,
+      "answer": "I could not find enough information in the available documents."
+    },
+    {
+      "question": "What are the rules of chess?",
+      "expected": null,
+      "pass": true,
+      "answer": "I could not find enough information in the available documents."
+    }
+  ]
+}

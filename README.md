@@ -4,6 +4,10 @@ A bilingual (English / Spanish) document question-answering workbench built with
 
 [Español](README.es.md) · [Architecture and interview notes](ARCHITECTURE.md)
 
+## Application preview
+
+![Verified workspace with a synthetic handbook answer and citation](docs/workspace.webp)
+
 ## What it does
 
 - Register and sign in; passwords are salted PBKDF2 hashes, sessions are expiring opaque tokens stored hashed.
@@ -69,6 +73,8 @@ Compose includes PostgreSQL with pgvector. Application metadata, permissions and
 python -m unittest discover -s tests -v
 python evaluate.py --output evaluation-results.json
 ```
+
+Verified locally: 11 automated tests passed, React production build passed, and Chromium browser smoke test verified account registration, loading demo documents, asking a question, citations, language switching and logout.
 
 The checked-in evaluation dataset contains 50 answerable paraphrases of ten synthetic facts and five unanswerable questions. It checks gold answer text plus a citation (or abstention); it does not measure broad semantic accuracy or prove production readiness. See [the reproducible demo results](demo/evaluation-results.json). The evaluator tests the currently configured provider and may make paid calls in OpenAI mode. CI uses demo mode.
 
